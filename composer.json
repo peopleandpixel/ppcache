@@ -1,0 +1,23 @@
+{
+  "name": "peopleandpixel/ppcache",
+  "description": "fast and easy caching",
+  "minimum-stability": "stable",
+  "license": "GPL-3.0-or-later",
+  "authors": [
+    {
+      "name": "Jens Reinemuth",
+      "email": "jens@peopleandpixel.pt"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "openWebX\\openCache\\": "src"
+    }
+  },
+  "require": {
+    "php": ">=8.4",
+    "phpfastcache/phpfastcache": "^8.0",
+    "ext-igbinary": "*",
+    "predis/predis": "^1.1"
+  }
+}
